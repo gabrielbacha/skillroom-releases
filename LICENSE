@@ -1,0 +1,93 @@
+Skillroom License
+
+Copyright (c) 2026 Gabriel Bacha. All rights reserved.
+
+This license is between you and Gabriel Bacha ("I", "me"), who publishes
+Skillroom under the name Mindful Apps. It covers the Skillroom desktop
+application and the skillroom command line tool, with their updates
+("Skillroom"). When you install or use Skillroom, you accept this license. If
+you do not accept it, do not install or use Skillroom.
+
+1. Free use
+
+You can install and use Skillroom free of charge, on any number of computers,
+for personal or business use. You can give other people the unmodified
+installers and archives, free of charge.
+
+2. What you must not do
+
+Except where the law gives you the right, you must not:
+
+  a. sell, rent or sublicense Skillroom, or include it in something you sell;
+  b. modify, reverse engineer, decompile or disassemble Skillroom, or make
+     derivative works of it;
+  c. remove or change its copyright and license notices.
+
+Skillroom is not open source. This license gives you no rights to its source
+code.
+
+3. Your files and your agents
+
+Your skills and your files stay yours. Skillroom changes the files on your
+computer that you tell it to change, such as your skill folders. If you let an
+AI agent or another program run the skillroom command, you are responsible for
+what it does. Keep a backup.
+
+4. Other products
+
+Skillroom works with AI coding agents and tools of other companies, such as
+Claude Code, Codex and Antigravity. Their own terms apply to them. I am not
+affiliated with those companies, and they do not endorse Skillroom.
+Third-party components inside Skillroom stay under their own licenses, and
+this license does not limit the rights that those licenses give you.
+
+5. Updates and support
+
+Skillroom checks for new versions and can download and install them. You can
+turn off the automatic check in its settings. An update can add, change or
+remove features. I have no obligation to make updates or to give support.
+
+6. Ownership
+
+Skillroom is licensed, not sold. I keep all rights in Skillroom that this
+license does not give to you. If you send me ideas or feedback, I can use them
+without any obligation to you.
+
+7. End of the license
+
+This license ends automatically if you do not obey it. When it ends, stop
+using Skillroom and delete your copies. Sections 2, 6, 8, 9 and 10 continue
+after it ends.
+
+8. No warranty
+
+SKILLROOM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. I DO NOT WARRANT THAT SKILLROOM IS FREE OF ERRORS OR THAT IT
+WILL NOT CHANGE OR LOSE FILES.
+
+9. Limitation of liability
+
+TO THE EXTENT THE LAW PERMITS, I AM NOT LIABLE FOR INDIRECT, INCIDENTAL,
+SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST DATA, PROFITS OR
+GOODWILL. MY TOTAL LIABILITY FOR ALL CLAIMS ABOUT SKILLROOM IS LIMITED TO
+US$10.
+
+10. Your rights as a consumer
+
+If you are a consumer, the law of your country can give you rights that this
+license cannot remove or limit. Nothing in this license affects those rights.
+Where the law does not let me exclude a warranty or limit my liability, I
+exclude or limit it only as far as the law permits.
+
+11. Changes
+
+I can publish a new version of this license for later versions of Skillroom.
+The license that was public when a version of Skillroom was released applies
+to that version.
+
+12. Contact
+
+Gabriel Bacha, Mindful Apps
+support@mindfulapps.xyz
+https://getskillroom.com/
